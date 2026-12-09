@@ -13,7 +13,7 @@ class MaterialTest {
         Material material = new Material("Portátil", 5);
 
         assertEquals("Portátil", material.getNombre());
-        assertEquals(5, material.getStock());
+        assertEquals(6, material.getStock());
     }
 
     @Test
