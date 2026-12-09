@@ -1,8 +1,10 @@
-package asier.gestion_prestamos.model;
+package asier.gestion_prestamos;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
+
+import asier.gestion_prestamos.model.Material;
 
 class MaterialTest {
 

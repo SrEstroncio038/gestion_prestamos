@@ -1,10 +1,12 @@
-package asier.gestion_prestamos.model;
+package asier.gestion_prestamos;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
 
 import java.time.LocalDate;
 import org.junit.jupiter.api.Test;
+
+import asier.gestion_prestamos.model.Prestamo;
 
 class PrestamoTest {
 
